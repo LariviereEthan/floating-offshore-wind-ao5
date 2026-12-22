@@ -1,5 +1,3 @@
-# gemini-code-1797968027897
-
 # 540 MW Floating Offshore Wind Farm — Multi-Physics & Techno-Economic Pipeline (AO5 Groix & Belle-Île)
 
 Open, reproducible Python workflow coupling **10-year ERA5 metocean reanalysis**, **OpenFAST** aero-hydro-servo-elastic surrogate curves, **FLORIS v4.6** farm-level wake modeling, and an **NREL 2024 / French CfD bankable financial model** for a 540 MW floating offshore wind farm (36 × IEA 15 MW RWT on UMaine VolturnUS-S semi-submersible platforms) at the French AO5 commercial tender site in the Bay of Biscay.
